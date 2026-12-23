@@ -100,7 +100,7 @@ Menampilkan pemilihan slot dan karcis digital.
 
 Pastikan sistem Anda memiliki:
 
-- PHP ^8.1
+- PHP ^8.4
 - Composer
 - Node.js & NPM
 - MySQL Database
@@ -118,10 +118,33 @@ cd parkiran-app
 
 ### 2️⃣ Install Dependencies
 
+Jalankan perintah berikut untuk menginstal seluruh dependensi backend (PHP/Laravel) dan frontend (Node.js):
+
 ```bash
 composer install
 npm install
 ```
+
+> **⚠️ Troubleshooting (Khusus Pengguna Windows):**
+>
+> * **Error `Permission denied` saat `composer install`:**
+>   Matikan sementara **Windows Defender (Real-time protection)** atau antivirus lain (seperti Smadav) selama proses instalasi berlangsung karena pemindaian *real-time* sering memblokir ekstraksi file `.zip` di folder `vendor`. *(Aktifkan kembali antivirus setelah instalasi selesai).*
+> * **Alternatif tanpa mematikan antivirus (via Git):**
+>   Jika masih gagal mengunduh file arsip `.zip`, gunakan opsi `--prefer-source` dengan memperpanjang batas waktu (*timeout*):
+>   ```powershell
+>   # PowerShell
+>   \$env:COMPOSER_PROCESS_TIMEOUT=2000; composer install --prefer-source
+>   ```
+>   ```bash
+>   # CMD / Git Bash
+>   COMPOSER_PROCESS_TIMEOUT=2000 composer install --prefer-source
+>   ```
+> * **Peringatan `esbuild` saat `npm install`:**
+>   Jika muncul peringatan *install scripts* pada `esbuild`, jalankan perintah berikut agar Vite berjalan normal:
+>   ```bash
+>   npm install-scripts approve esbuild
+>   ```
+
 
 ### 3️⃣ Konfigurasi Environment
 
