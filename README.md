@@ -32,6 +32,19 @@ Menampilkan laporan pendapatan harian, bulanan, serta fitur export ke PDF & Exce
 
 ---
 
+## 📺 Display Kapasitas Parkir
+Menampilkan informasi seluruh area parkir secara real-time, mulai dari ketersediaan slot, persentase keterisian, kapasitas total, hingga status area yang sudah penuh.
+
+![Display Kapasitas Parkir](docs/images/display.png)
+
+---
+
+## 🖨️ Kiosk Parkir
+Halaman untuk pengendara. Pemarkir cukup menekan tombol di layar agar mendapatkan kode qr untuk ditunjukan lagi ketika keluar/selesai parkir.
+![Kiosk Parkir](docs/images/kiosk.png)
+
+---
+
 ## 📱 Pilih Slot dan Karcis Digital (Mobile)
 Menampilkan pemilihan slot dan karcis digital.
 
